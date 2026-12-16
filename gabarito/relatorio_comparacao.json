@@ -660,7 +660,7 @@
     "campo": "gestor_fiscal",
     "tipo": "descritivo",
     "esperado": "Nomeado diretamente no corpo (nome e CPF do fiscal)",
-    "obtido": "Sr. ANTONIO FERNANDES FERREIRA DA SILVA, inscrito no CPF nº 667.866.223-72",
+    "obtido": "Sr. ANTONIO FERNANDES FERREIRA DA SILVA, inscrito no CPF nº ***.***.***-**",
     "veredito": "REVISAR (ambos indicam presença; conteúdo requer leitura humana)"
   },
   {
