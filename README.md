@@ -14,7 +14,7 @@ A pesquisa segue o Design Science Research (Peffers et al., 2007). Dos módulos 
 tcc-agente-ia-contratos/
 ├── README.md
 ├── .gitignore
-├── src/
+├── scr/
 │   └── prototipo_gestao_contratos.ipynb    # notebook do protótipo
 ├── contratos/                              # os 8 contratos da amostra (PDF)
 └── gabarito/
@@ -58,7 +58,7 @@ Os contratos são documentos públicos e foram mantidos tal como publicados no P
 2. Criar um arquivo `.env` na raiz do repositório com a linha `ANTHROPIC_API_KEY=sua_chave` (a chave não está no repositório).
 3. O notebook procura as pastas `contratos/` e `gabarito/` a partir do diretório em que é executado, que deve ser a **raiz** do repositório:
    - **VS Code:** nas configurações, defina `jupyter.notebookFileRoot` como `${workspaceFolder}` e abra a pasta raiz do repositório;
-   - **Jupyter:** copie o notebook de `src/` para a raiz antes de executar.
+   - **Jupyter:** copie o notebook de `scr/` para a raiz antes de executar.
 4. Executar as células em ordem: extração de texto, renderização dos PDFs digitalizados, envio à API e comparação com o gabarito.
 
 Modelo utilizado: `claude-haiku-4-5-20251001`, temperatura 0. Uma nova execução chama a API novamente, com custo, e gera novos tempos e tokens; a reprodução exata também depende da disponibilidade dessa versão do modelo.
