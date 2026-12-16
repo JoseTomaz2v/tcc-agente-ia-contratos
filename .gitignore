@@ -1,3 +1,4 @@
 .env
 contratos/_texto_extraido/
 contratos/_paginas_imagem/
+gabarito/resultados_llm/
